@@ -1,0 +1,16 @@
+{
+  "name": "Priyanshu Industrial Services",
+  "short_name": "Priyanshu Safety",
+  "description": "Industrial fire safety, protection systems, equipment supply, maintenance, AMC, training, and safety manpower across Gujarat.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#101C2C",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

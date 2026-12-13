@@ -1,0 +1,8 @@
+{
+  "name": "Priyanshu Industrial Services",
+  "description": "Industrial fire safety, fire protection systems, equipment supply, system maintenance, AMC, fire safety training, and industrial safety manpower services across Bharuch and Gujarat, India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
